@@ -29,7 +29,7 @@
     "@types/node": "latest",
     "esbuild": "latest",
     "eslint": "^9.39.5",
-    "eslint-plugin-obsidianmd": "^0.4.2",
+    "eslint-plugin-obsidianmd": "^0.6.0",
     "obsidian": "latest",
     "typescript": "latest"
   }
